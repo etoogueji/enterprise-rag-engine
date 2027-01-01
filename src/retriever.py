@@ -20,7 +20,8 @@ class HybridRerankRetriever:
         self.embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
         
         print("[*] Loading local Cross-Encoder re-ranker (bge-reranker-base)...")
-        # Downloads free lightweight local cross-encoder model
+
+        # will download lightweight local cross-encoder model:
         self.reranker = CrossEncoder("BAAI/bge-reranker-base")
 
         qdrant_kwargs = {"url": QDRANT_URL}
