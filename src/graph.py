@@ -59,7 +59,7 @@ def generate_node(state: GraphState):
 
     context = "\n\n".join([f"--- Excerpt {idx+1} ---\n{doc['parent_text']}" for idx, doc in enumerate(docs)])
 
-    prompt = f"""You are a precise enterprise AI assistant. Answer the user question using ONLY the provided context excerpts below. 
+    prompt = f"""You are a precise enterprise AI assistant. Answer the user's question using ONLY the provided context excerpts below. 
 If the answer cannot be determined from the context, state that you do not have enough information.
 
 Context:
